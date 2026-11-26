@@ -304,9 +304,9 @@ export default function OrderDialog() {
                         {main.emoji}
                       </span>
                       <span className="min-w-0 flex-1">
-                        <span className="block font-display text-[1.45rem] font-medium leading-tight sm:text-[1.7rem]">{main.name}</span>
-                        <span className="block text-[13px] text-grano/65">{main.note}</span>
-                        <span className="block whitespace-nowrap text-[13px] tabular-nums text-grano/65">{main.display}</span>
+                        <span className="block whitespace-nowrap text-[1.1rem] font-medium uppercase leading-tight tracking-[0.04em] sm:text-[1.6rem] sm:tracking-[0.08em]">Clientes nuevos</span>
+                        <span className="mt-1 block text-[14px] text-grano/75">{main.name}</span>
+                        <span className="block whitespace-nowrap text-[14px] tabular-nums text-grano/75">{main.display}</span>
                       </span>
                       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" className="shrink-0 opacity-50 transition group-hover:translate-x-0.5 group-hover:opacity-100" aria-hidden="true">
                         <path d="M9 6l6 6-6 6" strokeLinecap="round" strokeLinejoin="round" />
